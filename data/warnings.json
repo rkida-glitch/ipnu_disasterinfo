@@ -1,8 +1,8 @@
 {
   "ok": true,
   "source": "JMA R8 warning JSON",
-  "report_datetime": "2026-12-05T16:19:00+09:00",
-  "generated_at": "2026-12-05T13:03:32.186631+00:00",
+  "report_datetime": "2026-12-06T04:41:00+09:00",
+  "generated_at": "2026-12-05T21:15:24.614338+00:00",
   "source_reports": [
     {
       "product": "VPWW55",
@@ -18,7 +18,7 @@
     },
     {
       "product": "VPWW58",
-      "report_datetime": "2026-12-05T16:19:00+09:00",
+      "report_datetime": "2026-12-06T04:41:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
@@ -30,7 +30,7 @@
     },
     {
       "product": "VPWW61",
-      "report_datetime": "2026-12-05T16:19:00+09:00",
+      "report_datetime": "2026-12-06T04:41:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     }
@@ -42,11 +42,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -56,11 +56,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -70,11 +70,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -84,11 +84,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -98,11 +98,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -112,11 +112,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -126,11 +126,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -140,11 +140,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -154,11 +154,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -168,11 +168,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -181,8 +181,12 @@
       "name": "野々市市",
       "warnings": [
         {
+          "name": "強風注意報",
+          "status": "継続"
+        },
+        {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -191,8 +195,12 @@
       "name": "川北町",
       "warnings": [
         {
+          "name": "強風注意報",
+          "status": "継続"
+        },
+        {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -201,8 +209,12 @@
       "name": "津幡町",
       "warnings": [
         {
+          "name": "強風注意報",
+          "status": "継続"
+        },
+        {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -212,11 +224,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -226,11 +238,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -240,11 +252,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -253,8 +265,12 @@
       "name": "中能登町",
       "warnings": [
         {
+          "name": "強風注意報",
+          "status": "継続"
+        },
+        {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -264,11 +280,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -278,11 +294,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     }
