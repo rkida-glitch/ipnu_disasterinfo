@@ -1,8 +1,8 @@
 {
   "ok": true,
   "source": "JMA R8 warning JSON",
-  "report_datetime": "2026-12-17T06:04:00+09:00",
-  "generated_at": "2026-12-17T00:24:23.392813+00:00",
+  "report_datetime": "2026-12-17T10:09:00+09:00",
+  "generated_at": "2026-12-17T06:21:57.829500+00:00",
   "source_reports": [
     {
       "product": "VPWW55",
@@ -24,7 +24,7 @@
     },
     {
       "product": "VPWW59",
-      "report_datetime": "2026-12-15T16:16:00+09:00",
+      "report_datetime": "2026-12-17T10:09:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
@@ -43,6 +43,10 @@
         {
           "name": "強風注意報",
           "status": "継続"
+        },
+        {
+          "name": "波浪注意報",
+          "status": "発表"
         },
         {
           "name": "雷注意報",
@@ -73,6 +77,10 @@
           "status": "継続"
         },
         {
+          "name": "波浪注意報",
+          "status": "発表"
+        },
+        {
           "name": "雷注意報",
           "status": "発表"
         }
@@ -85,6 +93,10 @@
         {
           "name": "強風注意報",
           "status": "継続"
+        },
+        {
+          "name": "波浪注意報",
+          "status": "発表"
         },
         {
           "name": "雷注意報",
@@ -101,6 +113,10 @@
           "status": "継続"
         },
         {
+          "name": "波浪注意報",
+          "status": "発表"
+        },
+        {
           "name": "雷注意報",
           "status": "発表"
         }
@@ -113,6 +129,10 @@
         {
           "name": "強風注意報",
           "status": "継続"
+        },
+        {
+          "name": "波浪注意報",
+          "status": "発表"
         },
         {
           "name": "雷注意報",
@@ -129,6 +149,10 @@
           "status": "継続"
         },
         {
+          "name": "波浪注意報",
+          "status": "発表"
+        },
+        {
           "name": "雷注意報",
           "status": "発表"
         }
@@ -141,6 +165,10 @@
         {
           "name": "強風注意報",
           "status": "継続"
+        },
+        {
+          "name": "波浪注意報",
+          "status": "発表"
         },
         {
           "name": "雷注意報",
@@ -157,6 +185,10 @@
           "status": "継続"
         },
         {
+          "name": "波浪注意報",
+          "status": "発表"
+        },
+        {
           "name": "雷注意報",
           "status": "発表"
         }
@@ -169,6 +201,10 @@
         {
           "name": "強風注意報",
           "status": "継続"
+        },
+        {
+          "name": "波浪注意報",
+          "status": "発表"
         },
         {
           "name": "雷注意報",
@@ -227,6 +263,10 @@
           "status": "継続"
         },
         {
+          "name": "波浪注意報",
+          "status": "発表"
+        },
+        {
           "name": "雷注意報",
           "status": "発表"
         }
@@ -241,6 +281,10 @@
           "status": "継続"
         },
         {
+          "name": "波浪注意報",
+          "status": "発表"
+        },
+        {
           "name": "雷注意報",
           "status": "発表"
         }
@@ -253,6 +297,10 @@
         {
           "name": "強風注意報",
           "status": "継続"
+        },
+        {
+          "name": "波浪注意報",
+          "status": "発表"
         },
         {
           "name": "雷注意報",
