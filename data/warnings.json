@@ -1,8 +1,8 @@
 {
   "ok": true,
   "source": "JMA R8 warning JSON",
-  "report_datetime": "2026-12-19T23:52:00+09:00",
-  "generated_at": "2026-12-19T17:35:00.567499+00:00",
+  "report_datetime": "2026-12-20T04:32:00+09:00",
+  "generated_at": "2026-12-19T20:30:21.325093+00:00",
   "source_reports": [
     {
       "product": "VPWW55",
@@ -18,7 +18,7 @@
     },
     {
       "product": "VPWW58",
-      "report_datetime": "2026-12-19T16:02:00+09:00",
+      "report_datetime": "2026-12-20T04:32:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
@@ -42,7 +42,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -56,7 +56,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -70,7 +70,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -84,7 +84,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -98,7 +98,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -112,7 +112,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -126,7 +126,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -140,7 +140,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -154,7 +154,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -168,7 +168,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -197,7 +197,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -211,7 +211,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -225,7 +225,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -236,7 +236,12 @@
     {
       "code": "1740700",
       "name": "中能登町",
-      "warnings": []
+      "warnings": [
+        {
+          "name": "強風注意報",
+          "status": "発表"
+        }
+      ]
     },
     {
       "code": "1746100",
@@ -244,7 +249,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
@@ -258,7 +263,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
