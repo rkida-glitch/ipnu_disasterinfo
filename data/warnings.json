@@ -1,8 +1,8 @@
 {
   "ok": true,
   "source": "JMA R8 warning JSON",
-  "report_datetime": "2026-12-19T16:02:00+09:00",
-  "generated_at": "2026-12-19T13:04:15.845158+00:00",
+  "report_datetime": "2026-12-19T23:52:00+09:00",
+  "generated_at": "2026-12-19T17:35:00.567499+00:00",
   "source_reports": [
     {
       "product": "VPWW55",
@@ -24,13 +24,13 @@
     },
     {
       "product": "VPWW59",
-      "report_datetime": "2026-12-19T16:02:00+09:00",
+      "report_datetime": "2026-12-19T23:52:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
     {
       "product": "VPWW61",
-      "report_datetime": "2026-12-19T04:29:00+09:00",
+      "report_datetime": "2026-12-19T23:52:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     }
@@ -46,11 +46,7 @@
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -65,10 +61,6 @@
         {
           "name": "波浪注意報",
           "status": "継続"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
         }
       ]
     },
@@ -82,11 +74,7 @@
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -101,10 +89,6 @@
         {
           "name": "波浪注意報",
           "status": "継続"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
         }
       ]
     },
@@ -119,10 +103,6 @@
         {
           "name": "波浪注意報",
           "status": "継続"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
         }
       ]
     },
@@ -136,11 +116,7 @@
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -154,11 +130,7 @@
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -172,11 +144,7 @@
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -190,11 +158,7 @@
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -208,43 +172,24 @@
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
     {
       "code": "1721200",
       "name": "野々市市",
-      "warnings": [
-        {
-          "name": "雷注意報",
-          "status": "発表"
-        }
-      ]
+      "warnings": []
     },
     {
       "code": "1732400",
       "name": "川北町",
-      "warnings": [
-        {
-          "name": "雷注意報",
-          "status": "発表"
-        }
-      ]
+      "warnings": []
     },
     {
       "code": "1736100",
       "name": "津幡町",
-      "warnings": [
-        {
-          "name": "雷注意報",
-          "status": "発表"
-        }
-      ]
+      "warnings": []
     },
     {
       "code": "1736500",
@@ -256,11 +201,7 @@
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -274,11 +215,7 @@
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -292,23 +229,14 @@
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
     {
       "code": "1740700",
       "name": "中能登町",
-      "warnings": [
-        {
-          "name": "雷注意報",
-          "status": "発表"
-        }
-      ]
+      "warnings": []
     },
     {
       "code": "1746100",
@@ -321,10 +249,6 @@
         {
           "name": "波浪注意報",
           "status": "継続"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
         }
       ]
     },
@@ -339,10 +263,6 @@
         {
           "name": "波浪注意報",
           "status": "継続"
-        },
-        {
-          "name": "雷注意報",
-          "status": "発表"
         }
       ]
     }
