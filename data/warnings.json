@@ -1,8 +1,8 @@
 {
   "ok": true,
   "source": "JMA R8 warning JSON",
-  "report_datetime": "2026-12-20T04:32:00+09:00",
-  "generated_at": "2026-12-19T23:25:48.731321+00:00",
+  "report_datetime": "2026-12-20T10:21:00+09:00",
+  "generated_at": "2026-12-20T02:12:25.709256+00:00",
   "source_reports": [
     {
       "product": "VPWW55",
@@ -18,13 +18,13 @@
     },
     {
       "product": "VPWW58",
-      "report_datetime": "2026-12-20T04:32:00+09:00",
+      "report_datetime": "2026-12-20T10:21:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
     {
       "product": "VPWW59",
-      "report_datetime": "2026-12-19T23:52:00+09:00",
+      "report_datetime": "2026-12-20T10:21:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
@@ -236,12 +236,7 @@
     {
       "code": "1740700",
       "name": "中能登町",
-      "warnings": [
-        {
-          "name": "強風注意報",
-          "status": "発表"
-        }
-      ]
+      "warnings": []
     },
     {
       "code": "1746100",
