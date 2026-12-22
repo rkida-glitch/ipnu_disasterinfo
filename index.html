@@ -8,7 +8,7 @@
   <link rel="stylesheet"
         href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         crossorigin="">
-  <link rel="stylesheet" href="./styles.css?v=4.4">
+  <link rel="stylesheet" href="./styles.css?v=4.6">
 
   <style>
     .header-update-status{
@@ -52,15 +52,15 @@
   <section class="panel panel-video">
     <div class="panel-head">
       <h2>地震リアルタイム情報</h2>
-      <span>YouTube LIVE</span>
+      <span id="youtubeStatus" class="youtube-status pending" role="status">配信確認中</span>
     </div>
     <div class="panel-body video-wrap">
-      <iframe
-        src="https://www.youtube.com/embed/ZeZ049BUy8Q?si=t4UiKASLQrVUF-Hz"
-        title="地震リアルタイム情報"
-        allow="autoplay; encrypted-media; picture-in-picture"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen></iframe>
+      <div id="youtubePlayerArea"></div>
+      <div id="youtubeNotice" class="youtube-notice">
+        <strong id="youtubeNoticeTitle">地震ライブ配信を確認しています</strong>
+        <p id="youtubeNoticeText">配信状況に応じて自動的に切り替わります。</p>
+        <a href="https://www.youtube.com/channel/UCyMW-_pfjsTG76c9tP5SErg/live" target="_blank" rel="noopener noreferrer">配信元を開く</a>
+      </div>
       <div class="video-source">
         映像出典：「自然災害情報共有放送局（ニコ生）BSC24」さま
       </div>
@@ -129,9 +129,11 @@
 
 <footer>
   <span>情報源：気象庁・国土地理院・YouTube</span>
-  <span id="systemState">β4.5：更新時刻表示</span>
+  <span id="systemState">β4.6：YouTube自動切替</span>
 </footer>
 
+<script src="./youtube-config.js?v=4.6"></script>
+<script src="./youtube-live.js?v=4.6"></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
 (() => {
