@@ -1,8 +1,8 @@
 {
   "ok": true,
   "source": "JMA R8 warning JSON",
-  "report_datetime": "2026-12-25T14:43:00+09:00",
-  "generated_at": "2026-12-25T08:16:21.714338+00:00",
+  "report_datetime": "2026-12-25T21:08:00+09:00",
+  "generated_at": "2026-12-25T15:49:46.328315+00:00",
   "source_reports": [
     {
       "product": "VPWW55",
@@ -18,13 +18,13 @@
     },
     {
       "product": "VPWW58",
-      "report_datetime": "2026-12-25T10:35:00+09:00",
+      "report_datetime": "2026-12-25T21:08:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
     {
       "product": "VPWW59",
-      "report_datetime": "2026-12-25T14:43:00+09:00",
+      "report_datetime": "2026-12-25T21:08:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
@@ -42,10 +42,10 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
+          "name": "波浪警報",
           "status": "発表"
         },
         {
@@ -60,11 +60,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -78,10 +78,10 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
+          "name": "波浪警報",
           "status": "発表"
         },
         {
@@ -96,11 +96,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
-          "status": "発表"
+          "name": "波浪警報",
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -114,11 +114,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
-          "status": "発表"
+          "name": "波浪警報",
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -132,10 +132,10 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
+          "name": "波浪警報",
           "status": "発表"
         },
         {
@@ -150,10 +150,10 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
+          "name": "波浪警報",
           "status": "発表"
         },
         {
@@ -168,10 +168,10 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
+          "name": "波浪警報",
           "status": "発表"
         },
         {
@@ -186,10 +186,10 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
+          "name": "波浪警報",
           "status": "発表"
         },
         {
@@ -204,10 +204,10 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
+          "name": "波浪警報",
           "status": "発表"
         },
         {
@@ -222,7 +222,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -236,7 +236,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -250,7 +250,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -264,10 +264,10 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
+          "name": "波浪警報",
           "status": "発表"
         },
         {
@@ -282,10 +282,10 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
+          "name": "波浪警報",
           "status": "発表"
         },
         {
@@ -300,10 +300,10 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪注意報",
+          "name": "波浪警報",
           "status": "発表"
         },
         {
@@ -318,7 +318,7 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -332,11 +332,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -350,11 +350,11 @@
       "warnings": [
         {
           "name": "強風注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
