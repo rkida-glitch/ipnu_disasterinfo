@@ -1,8 +1,8 @@
 {
   "ok": true,
   "source": "JMA R8 warning JSON",
-  "report_datetime": "2026-12-26T04:20:00+09:00",
-  "generated_at": "2026-12-26T01:01:35.349026+00:00",
+  "report_datetime": "2026-12-26T15:57:00+09:00",
+  "generated_at": "2026-12-26T07:10:58.893803+00:00",
   "source_reports": [
     {
       "product": "VPWW55",
@@ -18,7 +18,7 @@
     },
     {
       "product": "VPWW58",
-      "report_datetime": "2026-12-26T04:20:00+09:00",
+      "report_datetime": "2026-12-26T15:57:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
@@ -47,10 +47,6 @@
       "name": "金沢市",
       "warnings": [
         {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "波浪警報",
           "status": "継続"
         },
@@ -73,10 +69,6 @@
       "name": "七尾市",
       "warnings": [
         {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "波浪注意報",
           "status": "継続"
         },
@@ -90,10 +82,6 @@
       "code": "1720300",
       "name": "小松市",
       "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
         {
           "name": "波浪警報",
           "status": "継続"
@@ -117,10 +105,6 @@
       "name": "輪島市",
       "warnings": [
         {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "波浪警報",
           "status": "継続"
         },
@@ -135,10 +119,6 @@
       "name": "珠洲市",
       "warnings": [
         {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "波浪警報",
           "status": "継続"
         },
@@ -152,10 +132,6 @@
       "code": "1720600",
       "name": "加賀市",
       "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
         {
           "name": "波浪警報",
           "status": "継続"
@@ -179,10 +155,6 @@
       "name": "羽咋市",
       "warnings": [
         {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "波浪警報",
           "status": "継続"
         },
@@ -196,10 +168,6 @@
       "code": "1720900",
       "name": "かほく市",
       "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
         {
           "name": "波浪警報",
           "status": "継続"
@@ -223,10 +191,6 @@
       "name": "白山市",
       "warnings": [
         {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "波浪警報",
           "status": "継続"
         },
@@ -248,10 +212,6 @@
       "code": "1721100",
       "name": "能美市",
       "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
         {
           "name": "波浪警報",
           "status": "継続"
@@ -275,10 +235,6 @@
       "name": "野々市市",
       "warnings": [
         {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "雷注意報",
           "status": "継続"
         }
@@ -289,10 +245,6 @@
       "name": "川北町",
       "warnings": [
         {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "雷注意報",
           "status": "継続"
         }
@@ -302,10 +254,6 @@
       "code": "1736100",
       "name": "津幡町",
       "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
         {
           "name": "大雪注意報",
           "status": "発表"
@@ -325,10 +273,6 @@
       "name": "内灘町",
       "warnings": [
         {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "波浪警報",
           "status": "継続"
         },
@@ -342,10 +286,6 @@
       "code": "1738400",
       "name": "志賀町",
       "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
         {
           "name": "波浪警報",
           "status": "継続"
@@ -361,10 +301,6 @@
       "name": "宝達志水町",
       "warnings": [
         {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "波浪警報",
           "status": "継続"
         },
@@ -379,10 +315,6 @@
       "name": "中能登町",
       "warnings": [
         {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "雷注意報",
           "status": "継続"
         }
@@ -392,10 +324,6 @@
       "code": "1746100",
       "name": "穴水町",
       "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
         {
           "name": "波浪注意報",
           "status": "継続"
@@ -410,10 +338,6 @@
       "code": "1746300",
       "name": "能登町",
       "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
         {
           "name": "波浪注意報",
           "status": "継続"
