@@ -1,8 +1,8 @@
 {
   "ok": true,
   "source": "JMA R8 warning JSON",
-  "report_datetime": "2026-12-27T23:42:00+09:00",
-  "generated_at": "2026-12-27T19:58:51.184024+00:00",
+  "report_datetime": "2026-12-28T06:07:00+09:00",
+  "generated_at": "2026-12-27T23:41:13.029653+00:00",
   "source_reports": [
     {
       "product": "VPWW55",
@@ -36,7 +36,7 @@
     },
     {
       "product": "VPWW61",
-      "report_datetime": "2026-12-27T23:42:00+09:00",
+      "report_datetime": "2026-12-28T06:07:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     }
