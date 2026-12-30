@@ -1,8 +1,8 @@
 {
   "ok": true,
   "source": "JMA R8 warning JSON",
-  "report_datetime": "2026-12-30T04:14:00+09:00",
-  "generated_at": "2026-12-29T20:30:40.878008+00:00",
+  "report_datetime": "2026-12-30T06:31:00+09:00",
+  "generated_at": "2026-12-30T01:31:51.033273+00:00",
   "source_reports": [
     {
       "product": "VPWW55",
@@ -24,7 +24,7 @@
     },
     {
       "product": "VPWW59",
-      "report_datetime": "2026-12-30T04:14:00+09:00",
+      "report_datetime": "2026-12-30T06:31:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
@@ -60,22 +60,12 @@
     {
       "code": "1720400",
       "name": "輪島市",
-      "warnings": [
-        {
-          "name": "波浪注意報",
-          "status": "継続"
-        }
-      ]
+      "warnings": []
     },
     {
       "code": "1720500",
       "name": "珠洲市",
-      "warnings": [
-        {
-          "name": "波浪注意報",
-          "status": "継続"
-        }
-      ]
+      "warnings": []
     },
     {
       "code": "1720600",
