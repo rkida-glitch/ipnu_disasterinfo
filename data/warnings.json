@@ -1,8 +1,8 @@
 {
   "ok": true,
   "source": "JMA R8 warning JSON",
-  "report_datetime": "2027-01-01T10:20:00+09:00",
-  "generated_at": "2027-01-02T01:11:45.370979+00:00",
+  "report_datetime": "2027-01-02T12:37:00+09:00",
+  "generated_at": "2027-01-02T07:46:56.965679+00:00",
   "source_reports": [
     {
       "product": "VPWW55",
@@ -18,25 +18,25 @@
     },
     {
       "product": "VPWW58",
-      "report_datetime": "2027-01-01T10:20:00+09:00",
+      "report_datetime": "2027-01-02T12:37:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
     {
       "product": "VPWW59",
-      "report_datetime": "2027-01-01T04:11:00+09:00",
+      "report_datetime": "2027-01-02T12:37:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
     {
       "product": "VPWW60",
-      "report_datetime": "2027-01-01T10:20:00+09:00",
+      "report_datetime": "2027-01-02T12:37:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     },
     {
       "product": "VPWW61",
-      "report_datetime": "2027-01-01T10:20:00+09:00",
+      "report_datetime": "2027-01-02T12:37:00+09:00",
       "publishing_office": "金沢地方気象台",
       "source_url": "https://www.jma.go.jp/bosai/warning/data/r8/170000.json"
     }
@@ -48,59 +48,15 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "波浪警報",
-          "status": "発表"
-        },
-        {
-          "name": "大雪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
           "status": "継続"
         },
         {
-          "name": "着雪注意報",
-          "status": "発表"
-        }
-      ]
-    },
-    {
-      "code": "1720200",
-      "name": "七尾市",
-      "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "波浪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "継続"
-        }
-      ]
-    },
-    {
-      "code": "1720300",
-      "name": "小松市",
-      "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
           "name": "波浪警報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "大雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -112,7 +68,63 @@
         },
         {
           "name": "着雪注意報",
+          "status": "継続"
+        }
+      ]
+    },
+    {
+      "code": "1720200",
+      "name": "七尾市",
+      "warnings": [
+        {
+          "name": "風雪注意報",
+          "status": "継続"
+        },
+        {
+          "name": "波浪注意報",
+          "status": "継続"
+        },
+        {
+          "name": "大雪注意報",
           "status": "発表"
+        },
+        {
+          "name": "雷注意報",
+          "status": "継続"
+        },
+        {
+          "name": "着雪注意報",
+          "status": "発表"
+        }
+      ]
+    },
+    {
+      "code": "1720300",
+      "name": "小松市",
+      "warnings": [
+        {
+          "name": "風雪注意報",
+          "status": "継続"
+        },
+        {
+          "name": "波浪警報",
+          "status": "継続"
+        },
+        {
+          "name": "大雪注意報",
+          "status": "継続"
+        },
+        {
+          "name": "雷注意報",
+          "status": "継続"
+        },
+        {
+          "name": "なだれ注意報",
+          "status": "継続"
+        },
+        {
+          "name": "着雪注意報",
+          "status": "継続"
         }
       ]
     },
@@ -122,11 +134,11 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪警報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -140,11 +152,11 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪警報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -158,15 +170,15 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪警報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "大雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -174,11 +186,11 @@
         },
         {
           "name": "なだれ注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "着雪注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -188,15 +200,23 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪警報",
+          "status": "継続"
+        },
+        {
+          "name": "大雪注意報",
           "status": "発表"
         },
         {
           "name": "雷注意報",
           "status": "継続"
+        },
+        {
+          "name": "着雪注意報",
+          "status": "発表"
         }
       ]
     },
@@ -206,15 +226,15 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪警報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "大雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -222,7 +242,7 @@
         },
         {
           "name": "着雪注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -232,15 +252,15 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪警報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "大雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -248,11 +268,11 @@
         },
         {
           "name": "なだれ注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "着雪注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -262,15 +282,15 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪警報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "大雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -278,7 +298,7 @@
         },
         {
           "name": "着雪注意報",
-          "status": "発表"
+          "status": "継続"
         }
       ]
     },
@@ -288,35 +308,7 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
           "status": "継続"
-        }
-      ]
-    },
-    {
-      "code": "1732400",
-      "name": "川北町",
-      "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
-        },
-        {
-          "name": "雷注意報",
-          "status": "継続"
-        }
-      ]
-    },
-    {
-      "code": "1736100",
-      "name": "津幡町",
-      "warnings": [
-        {
-          "name": "風雪注意報",
-          "status": "発表"
         },
         {
           "name": "大雪注意報",
@@ -333,20 +325,72 @@
       ]
     },
     {
-      "code": "1736500",
-      "name": "内灘町",
+      "code": "1732400",
+      "name": "川北町",
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
-          "name": "波浪警報",
+          "name": "大雪注意報",
           "status": "発表"
         },
         {
           "name": "雷注意報",
           "status": "継続"
+        },
+        {
+          "name": "着雪注意報",
+          "status": "発表"
+        }
+      ]
+    },
+    {
+      "code": "1736100",
+      "name": "津幡町",
+      "warnings": [
+        {
+          "name": "風雪注意報",
+          "status": "継続"
+        },
+        {
+          "name": "大雪注意報",
+          "status": "継続"
+        },
+        {
+          "name": "雷注意報",
+          "status": "継続"
+        },
+        {
+          "name": "着雪注意報",
+          "status": "継続"
+        }
+      ]
+    },
+    {
+      "code": "1736500",
+      "name": "内灘町",
+      "warnings": [
+        {
+          "name": "風雪注意報",
+          "status": "継続"
+        },
+        {
+          "name": "波浪警報",
+          "status": "継続"
+        },
+        {
+          "name": "大雪注意報",
+          "status": "発表"
+        },
+        {
+          "name": "雷注意報",
+          "status": "継続"
+        },
+        {
+          "name": "着雪注意報",
+          "status": "発表"
         }
       ]
     },
@@ -356,15 +400,23 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪警報",
+          "status": "継続"
+        },
+        {
+          "name": "大雪注意報",
           "status": "発表"
         },
         {
           "name": "雷注意報",
           "status": "継続"
+        },
+        {
+          "name": "着雪注意報",
+          "status": "発表"
         }
       ]
     },
@@ -374,15 +426,23 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪警報",
+          "status": "継続"
+        },
+        {
+          "name": "大雪注意報",
           "status": "発表"
         },
         {
           "name": "雷注意報",
           "status": "継続"
+        },
+        {
+          "name": "着雪注意報",
+          "status": "発表"
         }
       ]
     },
@@ -392,11 +452,19 @@
       "warnings": [
         {
           "name": "風雪注意報",
+          "status": "継続"
+        },
+        {
+          "name": "大雪注意報",
           "status": "発表"
         },
         {
           "name": "雷注意報",
           "status": "継続"
+        },
+        {
+          "name": "着雪注意報",
+          "status": "発表"
         }
       ]
     },
@@ -406,11 +474,11 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
@@ -424,11 +492,11 @@
       "warnings": [
         {
           "name": "風雪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "波浪注意報",
-          "status": "発表"
+          "status": "継続"
         },
         {
           "name": "雷注意報",
